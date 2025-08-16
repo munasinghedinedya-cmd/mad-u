@@ -1,0 +1,47 @@
+<html>
+<head>
+  
+<title> MY web 2</title>
+<style type="text/css">
+   h1{text-align:center;
+       color:#ffb90f;}
+   body{background-color:#000000; /*this is  css element selector*/
+         font-size:3em;              /*3em=300%--*/
+       }
+    
+</style>
+
+<style type="text/css">
+   .love{font-family:arial;
+       color:#00ffff;               /*This is the class selector */
+   }
+</style>
+
+<style type="text/css">
+   #lve{font-family:"Times new romen";
+       color:#7fff00;         /*This is    id selector */
+   }
+</style>
+
+<style type="text/css">
+   p,h2,h3,table{
+       color:#ffffff;      /*-This is the Grouping selector-*/
+   }
+</style>
+<style type="text/css">
+  a:link{color:blue;}
+  a:visited{color:green;}
+  a:hover{color:yellow;}
+  a:active{active:red;}
+
+<style>
+
+
+
+
+																
+</head>
+<Body>
+</body>
+</html>
+
